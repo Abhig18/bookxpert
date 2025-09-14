@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+streamlit
+accelerate
+huggingface_hub[hf_xet]
+python-dotenv
+ipykernel
+datasets

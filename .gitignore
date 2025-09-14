@@ -1,0 +1,2 @@
+# Ignore model checkpoints and large files
+task_2/t5-finetuned-recipes/

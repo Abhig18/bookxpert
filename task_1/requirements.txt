@@ -1,0 +1,4 @@
+rapidfuzz
+sentence-transformers
+numpy
+scikit-learn
